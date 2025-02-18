@@ -9,12 +9,13 @@ Fecha: 18-02-25
 * Pablo Pérez Saavedra (UO288816)
 
 ## Decisiones:
-* Hemos dividido el proyecto en tres diferentes partes, aunque todos tenemos que responsabilizarnos y revisar lo que hagan los demás compañeros
+Hemos dividido el proyecto en tres diferentes partes
 * Front-end: Andrea y Sara Inés
 * Back-end: Saúl y Sara Lamuño
 * LLM: Pablo y Alejandro
 
-* Los pull request deberán ser revisados por tres personas
+Aunque todos tenemos que responsabilizarnos y revisar lo que hagan los demás compañeros.
+Los pull request deberán ser revisados por tres personas.
 
 
 ## Tareas:
