@@ -12,10 +12,13 @@ Fecha: 25-02-25
 * Usaremos Gémini por facilidades
 * Base de datos: MongoDB (preguntas) y SQLite (usuarios)
 * No internacionalizamos
+* Elegimos tema para las preguntas: Animales. Para que esta primera entrega solo funcione con una categoría.
 
 
 ## Tareas:
 * Actualizar documentación con decisiones definitivas
+* Crear una rama para cada parte (front, back, llm)
+
 ### * Front:
 *  Solo un modo de juego (ocultar modo multijugador)
 *  Mostrar imagenes y opciones correctamente
