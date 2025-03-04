@@ -22,6 +22,7 @@ Fecha: 04-03-25
 *  Agregar a la pantalla el LLM
 *  Integrar back y llm
 *  Mostrar aciertos al final
+*  Añadir cronómetro
 
 ### * Back:
 *  Cargar el nombre en español
