@@ -12,8 +12,8 @@
 Usar cucumber
 
 # Tareas:
-Cambiar el localhost por IP para que funcione bien el despliegue -> Andrea y Sara Inés
-Ajustar chat en front -> Andrea y Sara Inés
-Historias de usuario -> Sara Lamuño
-Arreglar LLM para que se interactúe con el -> Alejandro y Pablo
-Hacer modelo de preguntas más amplio -> Saul y Sara Lamuño
+* Cambiar el localhost por IP para que funcione bien el despliegue -> Andrea y Sara Inés
+* Ajustar chat en front -> Andrea y Sara Inés
+* Historias de usuario -> Sara Lamuño
+* Arreglar LLM para que se interactúe con el -> Alejandro y Pablo
+* Hacer modelo de preguntas más amplio -> Saul y Sara Lamuño
