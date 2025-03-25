@@ -10,8 +10,8 @@
 
 
 # Tareas:
-*Pruebas de carga -> Pablo y Alejandro
-*Completar testing -> Sara Lamuño
-*Limpiar codigo -> Andrea y Sara Inés
-*Arreglar despliegue -> Saul
-*Integrar LLM y nuevas categorias -> Andrea y Sara Inés
+* Pruebas de carga -> Pablo y Alejandro
+* Completar testing -> Sara Lamuño
+* Limpiar codigo -> Andrea y Sara Inés
+* Arreglar despliegue -> Saul
+* Integrar LLM y nuevas categorias -> Andrea y Sara Inés
