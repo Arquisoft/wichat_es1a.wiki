@@ -14,6 +14,7 @@
 - Test de cucumber -> Pablo, Sara y Andrea
 - Actualizar la documentación (baja del equipo) -> Andrea y Pablo
 - Test unitarios -> Alejandro y Saúl
+- Cambio de máquina virtual -> Alejandro
 
 # Baja:
 - Se ha dado de baja del grupo Sara Lamuño
