@@ -12,5 +12,8 @@
 - Quitar repetición de preguntas -> Saúl y Andrea
 - Cambiar a 1 minuto por pregunta -> Alejandro y Sara
 - Test de cucumber -> Pablo, Sara y Andrea
-- Actualizar la documentación -> Andrea y Pablo
+- Actualizar la documentación (baja del equipo) -> Andrea y Pablo
 - Test unitarios -> Alejandro y Saúl
+
+# Baja:
+- Se ha dado de baja del grupo Sara Lamuño
